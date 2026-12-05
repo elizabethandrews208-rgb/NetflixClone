@@ -1,0 +1,102 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cinebox – Watch Great Movies</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+
+<header id="hd"><div class="w top">
+  <a class="brand" href="#home" aria-label="Cinebox home">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff3d6e"/><stop offset="1" stop-color="#ff8a3d"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#lg)"/><path d="M24 18v28l22-14z" fill="#fff"/></svg>
+    <span class="logo">CINE<b>BOX</b></span>
+  </a>
+  <nav class="links" id="nav">
+    <a href="#home" data-p="home">Home</a><a href="#browse" data-p="browse">Movies</a><a href="#mylist" data-p="mylist">My List</a><a href="#about" data-p="about">About</a><a href="#contact" data-p="contact">Contact</a>
+  </nav>
+  <a class="sbtn" href="#browse" id="sbtn" aria-label="Search movies">🔍</a>
+  <button class="burger" id="bg" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</div></header>
+
+<main>
+<!-- HOME -->
+<div class="page" id="p-home">
+  <section class="hero" id="hero">
+    <img class="hbg" id="hImg" alt="" data-e="🎬">
+    <div class="hin w">
+      <span class="pill" id="hTag">★ FEATURED</span>
+      <h1 id="hTitle"></h1>
+      <div class="meta" id="hMeta"></div>
+      <p id="hSyn"></p>
+      <div class="hbtn"><button class="btn" id="hPlay">▶ Play</button><button class="btn ghost" id="hInfo">ⓘ More info</button></div>
+    </div>
+    <div class="dots" id="hDots"></div>
+  </section>
+  <div class="rows" id="rows"></div>
+</div>
+
+<!-- BROWSE -->
+<div class="page" id="p-browse"><div class="w">
+  <div class="phead" style="background-image:url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1400&q=70')"><h1>Movies</h1></div>
+  <div class="tools"><input class="f" id="q" type="search" placeholder="Search titles, genres or actors…" aria-label="Search movies"><select class="f" id="sort" aria-label="Sort"><option value="pop">Most popular</option><option value="new">Newest</option><option value="rate">Top rated</option><option value="az">A–Z</option></select></div>
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+</div></div>
+
+<!-- MY LIST -->
+<div class="page" id="p-mylist"><div class="w">
+  <div class="phead" style="background-image:url('https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=1400&q=70')"><h1>My List</h1></div>
+  <div class="grid" id="listGrid"></div>
+</div></div>
+
+<!-- ABOUT -->
+<div class="page" id="p-about"><div class="w">
+  <div class="phead" style="background-image:url('https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1400&q=70')"><h1>About Cinebox</h1></div>
+  <div class="two"><div><h2>Stories worth staying in for</h2><p>Cinebox brings hand-picked films together in one beautiful place. Browse by mood, save favourites to your list and find your next movie night in seconds.</p><p>Action, comedy, drama, sci-fi and family favourites, all in a clean, fast experience on any screen.</p><a class="btn" href="#browse">Start browsing</a></div>
+  <img src="https://images.unsplash.com/photo-1585647347483-22b66260dfff?auto=format&fit=crop&w=900&q=70" alt="Popcorn and a movie night" loading="lazy" data-e="🍿"></div>
+  <h2 class="sec">Choose your plan</h2>
+  <div class="plans">
+    <div class="plan"><h3>Mobile</h3><div class="price">₦2,500<small>/month</small></div><ul><li>Watch on 1 phone or tablet</li><li>Good picture quality</li><li>Unlimited movies</li></ul><a class="btn out" href="#contact">Choose Mobile</a></div>
+    <div class="plan pop"><span class="badge">MOST POPULAR</span><h3>Standard</h3><div class="price">₦4,500<small>/month</small></div><ul><li>Watch on 2 screens</li><li>Full HD quality</li><li>Download to watch offline</li></ul><a class="btn" href="#contact">Choose Standard</a></div>
+    <div class="plan"><h3>Premium</h3><div class="price">₦6,500<small>/month</small></div><ul><li>Watch on 4 screens</li><li>Ultra HD quality</li><li>Family profiles</li></ul><a class="btn out" href="#contact">Choose Premium</a></div>
+  </div>
+  <p class="sub">Prices shown are examples for this demo.</p>
+</div></div>
+
+<!-- CONTACT -->
+<div class="page" id="p-contact"><div class="w">
+  <div class="phead" style="background-image:url('https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=1400&q=70')"><h1>Contact us</h1></div>
+  <div class="cgrid"><img class="cimg" src="https://images.unsplash.com/photo-1556745757-8d76bdb6984b?auto=format&fit=crop&w=900&q=70" alt="Friendly support team" loading="lazy" data-e="💬">
+    <div class="card2"><h3>Say hello</h3><input class="f" id="cn" placeholder="Your name"><textarea class="f" id="ct" rows="4" placeholder="How can we help?"></textarea><button class="btn" id="cs">Send email</button><p class="sub">Or write to <a href="mailto:hello@cinebox.example">hello@cinebox.example</a></p></div></div>
+</div></div>
+</main>
+
+<footer><div class="w">
+  <div class="fg">
+    <div><a class="brand" href="#home"><span class="logo">CINE<b>BOX</b></span></a><p>Hand-picked films for every mood.</p></div>
+    <div><h4>Explore</h4><a href="#home">Home</a><a href="#browse">Movies</a><a href="#mylist">My List</a></div>
+    <div><h4>Company</h4><a href="#about">About</a><a href="#contact">Contact</a><a href="#about">Plans</a></div>
+    <div><h4>Get in touch</h4><a href="mailto:hello@cinebox.example">hello@cinebox.example</a></div>
+  </div>
+  <div class="copy">© <span id="yr"></span> Cinebox. All rights reserved. Demo site; titles and descriptions are fictional.</div>
+</div></footer>
+
+<!-- DETAILS -->
+<div class="modal" id="dm" hidden><div class="mbox" role="dialog" aria-modal="true" aria-label="Movie details">
+  <button class="x" id="dx" aria-label="Close">×</button>
+  <div class="mhero"><img id="dImg" alt="" data-e="🎬"><div class="mfade"></div><div class="mh"><h2 id="dTitle"></h2><div class="hbtn"><button class="btn" id="dPlay">▶ Play</button><button class="btn ghost" id="dList">+ My List</button><button class="ic" id="dLike" aria-label="Like">👍</button></div></div></div>
+  <div class="mb"><div><div class="meta" id="dMeta"></div><p id="dSyn"></p></div><div class="side"><p><span>Cast:</span> <b id="dCast"></b></p><p><span>Genres:</span> <b id="dGen"></b></p></div></div>
+</div></div>
+
+<!-- PLAYER -->
+<div class="player" id="pl" hidden><img id="pImg" alt="" data-e="🎬"><div class="pshade"></div>
+  <button class="x" id="px" aria-label="Close player">×</button>
+  <div class="pui"><h3 id="pTitle"></h3><p class="sub" id="pNote"></p>
+    <div class="pbar"><button class="ic big" id="pp" aria-label="Play or pause">▶</button><input type="range" id="seek" min="0" max="1000" value="0" aria-label="Progress"><span id="pt">0:00</span></div></div>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script src="script.js"></script>
+</body>
+</html>
